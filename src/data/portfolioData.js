@@ -41,7 +41,7 @@ export const SITE_CONFIG = {
    * so while this is empty, the Hero displays an animated visual backdrop using
    * thumbnails from your Best Edits.
    */
-  heroShowreelUrl: '',
+  heroShowreelUrl: './showreel.mp4',
 
   /**
    * Contact details — update the WhatsApp placeholder when ready.
@@ -146,6 +146,50 @@ export const VIDEOS = [
     videoUrl: '',
     thumbnail: './thumbs/winter-soldier.jpg',
   },
+  {
+    id: 'eminence-in-shadow',
+    title: 'Eminence in Shadow',
+    category: 'Anime',
+    featured: false,
+    aspectRatio: '16 / 9',
+    description: 'Anime montage edit cut to rhythm in CapCut.',
+    driveId: '1EbEb2ZFbe1LD4CcKvhyLEznl4WyqF1YO',
+    videoUrl: '',
+    thumbnail: './thumbs/eminence-in-shadow.jpg',
+  },
+  {
+    id: 'sukuna-highest-in-the-room',
+    title: 'Sukuna — Highest in the Room',
+    category: 'Anime',
+    featured: false,
+    aspectRatio: '16 / 9',
+    description: 'Anime montage edit featuring Sukuna with velocity pacing.',
+    driveId: '1fRFILCLajRtzxtr0pRGbBW_PBOGm_tud',
+    videoUrl: '',
+    thumbnail: '',
+  },
+  {
+    id: 'mini-piyush-28-days-later',
+    title: 'Mini Piyush — 28 Days Later',
+    category: 'Movie',
+    featured: false,
+    aspectRatio: '16 / 9',
+    description: 'Montage edit cut in CapCut.',
+    driveId: '1N_JfeUCGf-GkdPM2hFxE3bgVkBy7YCUg',
+    videoUrl: '',
+    thumbnail: '',
+  },
+  {
+    id: 'mug-edit',
+    title: 'Mug Edit',
+    category: 'Reels/Shorts',
+    featured: false,
+    aspectRatio: '16 / 9',
+    description: 'Short-form montage edit cut in CapCut.',
+    driveId: '1X-2cOUc3iYvJ4aQmq1h4wbNpNIa-He-y',
+    videoUrl: '',
+    thumbnail: '',
+  },
 ];
 
 /**
@@ -168,6 +212,19 @@ export const SKILLS_AND_TOOLS = [
     detail: 'Smooth time-remapping synced closely to drops, hits, and transitions.',
   },
 ];
+
+/**
+ * Before & After comparison slider (optional).
+ * Leave rawImage/finalImage empty until real raw footage frames are provided.
+ * Never uses fake footage; the slider appears automatically once both are set.
+ */
+export const BEFORE_AFTER = {
+  title: 'Raw footage to final cut',
+  rawImage: '',
+  finalImage: '',
+  rawLabel: 'Raw',
+  finalLabel: 'Final Edit',
+};
 
 /**
  * Services section — only what you offer, no fake pricing or claims.
